@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <style>
+        body{
+            font-family: fantasy;
+            background: linear-gradient(135deg,lightblue,lavender);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        h2 {
+            color: brown;
+            margin-bottom: 20PX;
+        }
+        .login-box{
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(164, 20, 20, 0.2);
+            width: 300px;
+        }
+        .input-box{
+            align-items: center;
+            margin: 10px 0;
+            display: flex;
+            border: 2px solid #ff4da6;
+            border-radius: 10px;
+            background: linear-gradient(to right,lightpink,orange);
+            padding: 5px 10px;
+        }
+        .input-box span{
+           margin-right: 8px;
+           font-size: 20px;      
+        }
+        input{
+            border: none;
+            outline: none;
+            flex: 1;
+            padding: 8px;
+            font-size: 14px;
+            background: transparent;
+        }
+        button{
+            margin-top: 15px;
+            color: white;
+            font-size: 16px;
+            padding: 10px 20px;   
+            border: none;
+            border-radius: 12px;  
+            cursor: pointer; 
+            background: linear-gradient(to right,#ff4da6,#ff9800);     
+            transition: 0.3s; 
+        }
+        button:hover{
+            transform: scale(1.1);
+            background: linear-gradient(to right,pink,lightblue);
+        }
+    </style>
+</head>
+<body>
+    <div class="login-box">
+        <h2>🔐 Login</h2>
+        <div class="input-box">
+         <span>🔑</span>
+         <input type="text">
+        </div> 
+        <div class="input-box">
+         <span>🔒</span>
+         <input type="password">
+        </div>
+        <button onclick="login()">🔓Login</button>
+    </div>
+
+    <script>
+        function login(){
+            window.location.href = "home1.html";
+        }
+    </script>
+</body>
+</html>

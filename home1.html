@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home page</title>
+    <style>
+        button{
+            margin-top: 15px;
+            color: white;
+            font-size: 16px;
+            padding: 10px 20px;   
+            border: none;
+            border-radius: 12px;  
+            cursor: pointer; 
+            background: linear-gradient(to right,#ff4da6,#ff9800);     
+            transition: 0.3s; 
+        }
+        button:hover{
+            transform: scale(1.1);
+            background: linear-gradient(to right,pink,lightblue);
+        }
+    </style>
+</head>
+<body>
+    <h1>💮 Welcome Vaishnavi</h1>
+    <button onclick="logout()"> logout</button>
+
+    <script>
+        function logout(){
+            window.location.href = "login1.html";
+        }
+    </script>
+</body>
+</html>
